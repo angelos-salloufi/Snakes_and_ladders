@@ -1,0 +1,28 @@
+table, td {
+  padding: 0;
+  margin: 0;
+  border-collapse: collapse;
+  border-spacing: 0;
+  border: none;
+}
+
+img {
+  display: block;
+  margin: 0; 
+}
+
+#diceImage {
+  position: absolute; 
+  z-index: 10; 
+  left: 120px; 
+  top: 20px; 
+  margin: 0;
+  padding: 0;         
+}
+
+.ex1, .ex2 {
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+
